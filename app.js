@@ -82,7 +82,7 @@ function render() {
     <p>SØLV bedeutet Silber. Wir mögen daran, wie schlicht es aussieht und wie es das Licht einfängt. JO steht für Jonas. Die beiden Buchstaben sind seine Unterschrift unter den Entwürfen.</p>
     <p><em>My ideas. My signature.</em></p>
     <p>Wie du die Sachen trägst, ist deine Geschichte. Vielleicht kombinierst du das weite Shirt mit deiner ältesten Jeans oder leihst dir den rosa Hoodie und gibst ihn am liebsten gar nicht mehr zurück. Genau solche Lieblingsstücke möchten wir machen.</p>
-    <p>be yourself. be sølv•jo.</p>`);
+    <p>be yourself. be sølv·jo.</p>`);
   else if(route==='contact')main.innerHTML=page(t('Contact','Kontakt'),'<form class="fields" id="contact"><label>Name<input required></label><label>Email<input type="email" required></label><label>'+t('Message','Nachricht')+'<textarea rows="5" required></textarea></label><button class="solid">'+t('Test message','Nachricht testen')+'</button><output></output></form>');
   else if(route==='account')main.innerHTML=page(t('Account','Konto'),'<p>'+t('You are browsing as a demo guest.','Du bist als Demo-Gast unterwegs.')+'</p>'+link('cart',t('View cart','Warenkorb ansehen')));
   else if(Object.hasOwn(information,route))main.innerHTML=page(information[route][0],'<p>'+information[route][1]+'</p>');

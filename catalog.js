@@ -1,7 +1,7 @@
 const products = [
   {
     "id": "baggy-t-shirt-grey",
-    "title": "SØ - SØLV•JO Baggy T-Shirt grey",
+    "title": "SØLV·JO Baggy T-Shirt grey",
     "price": 34.99,
     "sizes": [
       "XS",
@@ -14,11 +14,11 @@ const products = [
       "assets/grey.jpg",
       "assets/grey-back.jpg"
     ],
-    "description": " Oversized Boxy Fit mit Dropped Shoulders – hüftlang.  \n Material: 100 % Baumwolle, French Terry 260 g/m² \n Gerippter Kragen, Soft Washed Fabric, vorgeschrumpft \n Kleines Front-Logo (SØ), großes Back-Logo (SØLV•JO) \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
+    "description": " Oversized Boxy Fit mit Dropped Shoulders – hüftlang.  \n Material: 100 % Baumwolle, French Terry 260 g/m² \n Gerippter Kragen, Soft Washed Fabric, vorgeschrumpft \n SØLV·JO-Schriftzug klein auf der Brust und groß auf dem Rücken \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
   },
   {
     "id": "baggy-t-shirt-white",
-    "title": "SØ - SØLV•JO Baggy T-Shirt white",
+    "title": "SØLV·JO Baggy T-Shirt white",
     "price": 34.99,
     "sizes": [
       "XS",
@@ -31,11 +31,11 @@ const products = [
       "assets/white.jpg",
       "assets/white-back.jpg"
     ],
-    "description": " Oversized Boxy Fit mit Dropped Shoulders – hüftlang.  \n Material: 100 % Baumwolle, French Terry 260 g/m² \n Gerippter Kragen, Soft Washed Fabric, vorgeschrumpft \n Kleines Front-Logo (SØ), großes Back-Logo (SØLV•JO) \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
+    "description": " Oversized Boxy Fit mit Dropped Shoulders – hüftlang.  \n Material: 100 % Baumwolle, French Terry 260 g/m² \n Gerippter Kragen, Soft Washed Fabric, vorgeschrumpft \n SØLV·JO-Schriftzug klein auf der Brust und groß auf dem Rücken \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
   },
   {
     "id": "baggy-t-shirt-pink",
-    "title": "SØ - SØLV•JO Baggy T-Shirt pink",
+    "title": "SØLV·JO Baggy T-Shirt pink",
     "price": 34.99,
     "sizes": [
       "XS",
@@ -48,11 +48,11 @@ const products = [
       "assets/pink.jpg",
       "assets/pink-back.jpg"
     ],
-    "description": " Oversized Boxy Fit mit Dropped Shoulders – hüftlang.  \n Material: 100 % Baumwolle, French Terry 260 g/m² \n Gerippter Kragen, Soft Washed Fabric, vorgeschrumpft \n Kleines Front-Logo (SØ), großes Back-Logo (SØLV•JO) \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
+    "description": " Oversized Boxy Fit mit Dropped Shoulders – hüftlang.  \n Material: 100 % Baumwolle, French Terry 260 g/m² \n Gerippter Kragen, Soft Washed Fabric, vorgeschrumpft \n SØLV·JO-Schriftzug klein auf der Brust und groß auf dem Rücken \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
   },
   {
     "id": "baggy-t-shirt-schwarz",
-    "title": "SØ - SØLV•JO Baggy T-Shirt schwarz",
+    "title": "SØLV·JO Baggy T-Shirt schwarz",
     "price": 34.99,
     "sizes": [
       "XS",
@@ -65,11 +65,11 @@ const products = [
       "assets/black.jpg",
       "assets/black-back.jpg"
     ],
-    "description": " Oversized Boxy Fit mit Dropped Shoulders – hüftlang.  \n Material: 100 % Baumwolle, French Terry 260 g/m² \n Gerippter Kragen, Soft Washed Fabric, vorgeschrumpft \n Kleines Front-Logo (SØ), großes Back-Logo (SØLV•JO) \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
+    "description": " Oversized Boxy Fit mit Dropped Shoulders – hüftlang.  \n Material: 100 % Baumwolle, French Terry 260 g/m² \n Gerippter Kragen, Soft Washed Fabric, vorgeschrumpft \n SØLV·JO-Schriftzug klein auf der Brust und groß auf dem Rücken \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
   },
   {
     "id": "boyfriend-shorts-white",
-    "title": "SØ - SØLV•JO Boyfriend Shorts white",
+    "title": "SØLV·JO Boyfriend Shorts white",
     "price": 39.99,
     "sizes": [
       "XS",
@@ -82,11 +82,11 @@ const products = [
       "assets/boyfriend-shorts-white.jpg",
       "assets/boyfriend-shorts-white-back.jpg"
     ],
-    "description": " Knielange Shorts mit Low Waist und Relaxed Fit.  \n \n Material: 100 % Baumwolle, French Terry 320 g/m², innen angeraut \n Elastischer Bund mit innenliegender Kordel, Seitentaschen \n Front-Logo SØLV•JO, Single Right Back-Pocket-Logo Ø \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
+    "description": " Knielange Shorts mit Low Waist und Relaxed Fit.  \n \n Material: 100 % Baumwolle, French Terry 320 g/m², innen angeraut \n Elastischer Bund mit innenliegender Kordel, Seitentaschen \n SØLV·JO-Schriftzug vorne und auf der rechten Gesäßtasche \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
   },
   {
     "id": "boyfriend-shorts-black",
-    "title": "SØ - SØLV•JO Boyfriend Shorts black",
+    "title": "SØLV·JO Boyfriend Shorts black",
     "price": 39.99,
     "sizes": [
       "XS",
@@ -99,11 +99,11 @@ const products = [
       "assets/boyfriend-shorts-black.jpg",
       "assets/boyfriend-shorts-black-back.jpg"
     ],
-    "description": " Knielange Shorts mit Low Waist und Relaxed Fit.  \n \n Material: 100 % Baumwolle, French Terry 320 g/m², innen angeraut \n Elastischer Bund mit innenliegender Kordel, Seitentaschen \n Front-Logo SØLV•JO, Single Right Back-Pocket-Logo Ø \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
+    "description": " Knielange Shorts mit Low Waist und Relaxed Fit.  \n \n Material: 100 % Baumwolle, French Terry 320 g/m², innen angeraut \n Elastischer Bund mit innenliegender Kordel, Seitentaschen \n SØLV·JO-Schriftzug vorne und auf der rechten Gesäßtasche \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
   },
   {
     "id": "boyfriend-shorts-pink",
-    "title": "SØ - SØLV•JO Boyfriend Shorts pink",
+    "title": "SØLV·JO Boyfriend Shorts pink",
     "price": 39.99,
     "sizes": [
       "XS",
@@ -116,11 +116,11 @@ const products = [
       "assets/boyfriend-shorts-pink.jpg",
       "assets/boyfriend-shorts-pink-back.jpg"
     ],
-    "description": " Knielange Shorts mit Low Waist und Relaxed Fit.  \n \n Material: 100 % Baumwolle, French Terry 320 g/m², innen angeraut \n Elastischer Bund mit innenliegender Kordel, Seitentaschen \n Front-Logo SØLV•JO, Single Right Back-Pocket-Logo Ø \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
+    "description": " Knielange Shorts mit Low Waist und Relaxed Fit.  \n \n Material: 100 % Baumwolle, French Terry 320 g/m², innen angeraut \n Elastischer Bund mit innenliegender Kordel, Seitentaschen \n SØLV·JO-Schriftzug vorne und auf der rechten Gesäßtasche \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
   },
   {
     "id": "boyfriend-shorts-grey",
-    "title": "SØ - SØLV•JO Boyfriend Shorts grey",
+    "title": "SØLV·JO Boyfriend Shorts grey",
     "price": 39.99,
     "sizes": [
       "XS",
@@ -133,11 +133,11 @@ const products = [
       "assets/boyfriend-shorts-grey.jpg",
       "assets/boyfriend-shorts-grey-back.jpg"
     ],
-    "description": " Knielange Shorts mit Low Waist und Relaxed Fit.  \n \n Material: 100 % Baumwolle, French Terry 320 g/m², innen angeraut \n Elastischer Bund mit innenliegender Kordel, Seitentaschen \n Front-Logo SØLV•JO, Single Right Back-Pocket-Logo Ø \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
+    "description": " Knielange Shorts mit Low Waist und Relaxed Fit.  \n \n Material: 100 % Baumwolle, French Terry 320 g/m², innen angeraut \n Elastischer Bund mit innenliegender Kordel, Seitentaschen \n SØLV·JO-Schriftzug vorne und auf der rechten Gesäßtasche \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
   },
   {
     "id": "signature-hoodie-pink",
-    "title": "SØ - SØLV•JO Signature Hoodie pink",
+    "title": "SØLV·JO Signature Hoodie pink",
     "price": 59.99,
     "sizes": [
       "XS",
@@ -150,11 +150,11 @@ const products = [
       "assets/signature-hoodie-pink.jpg",
       "assets/signature-hoodie-pink-back.jpg"
     ],
-    "description": " Oversized Hoodie mit Dropped Shoulders und doppellagiger Kapuze.  \n Material: 80 % Baumwolle / 20 % Polyester, Heavy French Terry 420 g/m², innen angeraut \n Kängurutasche, gerippte Bündchen und Saum, Double Stitched \n Front-Logo SØ, großes Back-Logo SØLV•JO \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
+    "description": " Oversized Hoodie mit Dropped Shoulders und doppellagiger Kapuze.  \n Material: 80 % Baumwolle / 20 % Polyester, Heavy French Terry 420 g/m², innen angeraut \n Kängurutasche, gerippte Bündchen und Saum, Double Stitched \n SØLV·JO-Schriftzug auf Brust und Rücken \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
   },
   {
     "id": "signature-hoodie-grey",
-    "title": "SØ - SØLV•JO Signature Hoodie grey",
+    "title": "SØLV·JO Signature Hoodie grey",
     "price": 59.99,
     "sizes": [
       "XS",
@@ -167,11 +167,11 @@ const products = [
       "assets/signature-hoodie-grey.jpg",
       "assets/signature-hoodie-grey-back.jpg"
     ],
-    "description": " Oversized Hoodie mit Dropped Shoulders und doppellagiger Kapuze.  \n Material: 80 % Baumwolle / 20 % Polyester, Heavy French Terry 420 g/m², innen angeraut \n Kängurutasche, gerippte Bündchen und Saum, Double Stitched \n Front-Logo SØ, großes Back-Logo SØLV•JO \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
+    "description": " Oversized Hoodie mit Dropped Shoulders und doppellagiger Kapuze.  \n Material: 80 % Baumwolle / 20 % Polyester, Heavy French Terry 420 g/m², innen angeraut \n Kängurutasche, gerippte Bündchen und Saum, Double Stitched \n SØLV·JO-Schriftzug auf Brust und Rücken \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
   },
   {
     "id": "signature-hoodie-white",
-    "title": "SØ - SØLV•JO Signature Hoodie white",
+    "title": "SØLV·JO Signature Hoodie white",
     "price": 59.99,
     "sizes": [
       "XS",
@@ -184,11 +184,11 @@ const products = [
       "assets/signature-hoodie-white.jpg",
       "assets/signature-hoodie-white-back.jpg"
     ],
-    "description": " Oversized Hoodie mit Dropped Shoulders und doppellagiger Kapuze.  \n Material: 80 % Baumwolle / 20 % Polyester, Heavy French Terry 420 g/m², innen angeraut \n Kängurutasche, gerippte Bündchen und Saum, Double Stitched \n Front-Logo SØ, großes Back-Logo SØLV•JO \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
+    "description": " Oversized Hoodie mit Dropped Shoulders und doppellagiger Kapuze.  \n Material: 80 % Baumwolle / 20 % Polyester, Heavy French Terry 420 g/m², innen angeraut \n Kängurutasche, gerippte Bündchen und Saum, Double Stitched \n SØLV·JO-Schriftzug auf Brust und Rücken \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
   },
   {
     "id": "signature-sweatpants-grey",
-    "title": "SØ - SØLV•JO Signature Sweatpants grey",
+    "title": "SØLV·JO Signature Sweatpants grey",
     "price": 54.99,
     "sizes": [
       "XS",
@@ -201,11 +201,11 @@ const products = [
       "assets/signature-sweatpants-grey.jpg",
       "assets/signature-sweatpants-grey-back.jpg"
     ],
-    "description": " Sweatpants mit Wide Straight Leg, Low Waist und voller Länge. \n \n Material: 80 % Baumwolle / 20 % Polyester, Heavy French Terry 420 g/m², innen angeraut \n Elastischer Bund mit innenliegender Kordel, Seiten- und Gesäßtasche \n Front-Logo SØ, Single Right Back-Pocket-Logo Ø \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
+    "description": " Sweatpants mit Wide Straight Leg, Low Waist und voller Länge. \n \n Material: 80 % Baumwolle / 20 % Polyester, Heavy French Terry 420 g/m², innen angeraut \n Elastischer Bund mit innenliegender Kordel, Seiten- und Gesäßtasche \n SØLV·JO-Schriftzug vorne und auf der rechten Gesäßtasche \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
   },
   {
     "id": "signature-sweatpants-pink",
-    "title": "SØ - SØLV•JO Signature Sweatpants pink",
+    "title": "SØLV·JO Signature Sweatpants pink",
     "price": 54.99,
     "sizes": [
       "XS",
@@ -218,11 +218,11 @@ const products = [
       "assets/signature-sweatpants-pink.jpg",
       "assets/signature-sweatpants-pink-back.jpg"
     ],
-    "description": " Sweatpants mit Wide Straight Leg, Low Waist und voller Länge. \n \n Material: 80 % Baumwolle / 20 % Polyester, Heavy French Terry 420 g/m², innen angeraut \n Elastischer Bund mit innenliegender Kordel, Seiten- und Gesäßtasche \n Front-Logo SØ, Single Right Back-Pocket-Logo Ø \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
+    "description": " Sweatpants mit Wide Straight Leg, Low Waist und voller Länge. \n \n Material: 80 % Baumwolle / 20 % Polyester, Heavy French Terry 420 g/m², innen angeraut \n Elastischer Bund mit innenliegender Kordel, Seiten- und Gesäßtasche \n SØLV·JO-Schriftzug vorne und auf der rechten Gesäßtasche \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
   },
   {
     "id": "signature-sweatpants-white",
-    "title": "SØ - SØLV•JO Signature Sweatpants white",
+    "title": "SØLV·JO Signature Sweatpants white",
     "price": 54.99,
     "sizes": [
       "XS",
@@ -235,11 +235,11 @@ const products = [
       "assets/signature-sweatpants-white.jpg",
       "assets/signature-sweatpants-white-back.jpg"
     ],
-    "description": " Sweatpants mit Wide Straight Leg, Low Waist und voller Länge. \n \n Material: 80 % Baumwolle / 20 % Polyester, Heavy French Terry 420 g/m², innen angeraut \n Elastischer Bund mit innenliegender Kordel, Seiten- und Gesäßtasche \n Front-Logo SØ, Single Right Back-Pocket-Logo Ø \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
+    "description": " Sweatpants mit Wide Straight Leg, Low Waist und voller Länge. \n \n Material: 80 % Baumwolle / 20 % Polyester, Heavy French Terry 420 g/m², innen angeraut \n Elastischer Bund mit innenliegender Kordel, Seiten- und Gesäßtasche \n SØLV·JO-Schriftzug vorne und auf der rechten Gesäßtasche \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
   },
   {
     "id": "signature-sweatpants-black",
-    "title": "SØ - SØLV•JO Signature Sweatpants black",
+    "title": "SØLV·JO Signature Sweatpants black",
     "price": 54.99,
     "sizes": [
       "XS",
@@ -252,11 +252,11 @@ const products = [
       "assets/signature-sweatpants-black.jpg",
       "assets/signature-sweatpants-black-back.jpg"
     ],
-    "description": " Sweatpants mit Wide Straight Leg, Low Waist und voller Länge. \n \n Material: 80 % Baumwolle / 20 % Polyester, Heavy French Terry 420 g/m², innen angeraut \n Elastischer Bund mit innenliegender Kordel, Seiten- und Gesäßtasche \n Front-Logo SØ, Single Right Back-Pocket-Logo Ø \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
+    "description": " Sweatpants mit Wide Straight Leg, Low Waist und voller Länge. \n \n Material: 80 % Baumwolle / 20 % Polyester, Heavy French Terry 420 g/m², innen angeraut \n Elastischer Bund mit innenliegender Kordel, Seiten- und Gesäßtasche \n SØLV·JO-Schriftzug vorne und auf der rechten Gesäßtasche \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
   },
   {
     "id": "signature-hoodie-black",
-    "title": "SØ - SØLV•JO Signature Hoodie black",
+    "title": "SØLV·JO Signature Hoodie black",
     "price": 59.99,
     "sizes": [
       "XS",
@@ -269,6 +269,6 @@ const products = [
       "assets/signature-hoodie-black.jpg",
       "assets/signature-hoodie-black-back.jpg"
     ],
-    "description": " Oversized Hoodie mit Dropped Shoulders und doppellagiger Kapuze.  \n Material: 80 % Baumwolle / 20 % Polyester, Heavy French Terry 420 g/m², innen angeraut \n Kängurutasche, gerippte Bündchen und Saum, Double Stitched \n Front-Logo SØ, großes Back-Logo SØLV•JO \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
+    "description": " Oversized Hoodie mit Dropped Shoulders und doppellagiger Kapuze.  \n Material: 80 % Baumwolle / 20 % Polyester, Heavy French Terry 420 g/m², innen angeraut \n Kängurutasche, gerippte Bündchen und Saum, Double Stitched \n SØLV·JO-Schriftzug auf Brust und Rücken \n Pflege: 30 °C, nicht bleichen, nicht im Trockner trocknen \n "
   }
 ];
