@@ -19,7 +19,7 @@ const link = (route,label) => '<a href="#/' + route + '">' + label + '</a>';
 const page = (title,body,narrow=true) => '<section class="wrap '+(narrow?'narrow':'')+'"><h1>'+title+'</h1>'+body+'</section>';
 const card = p => '<a class="card" href="#/product/'+p.id+'"><img loading="lazy" src="'+p.photos[0]+'" alt="'+p.title+'"><span>'+p.title+'</span>'+money(p.price)+'</a>';
 const information = {
-  legal:['Impressum','SØLV·JO · jonasmannchen. Dieses Projekt ist eine Shop-Demo.'],
+  legal:['Impressum','SØLV·JO ist ein Demo-Shop von Jonas.'],
   privacy:['Datenschutz','Warenkorb, Region und Sprache werden lokal in deinem Browser gespeichert. Eingaben in Demo-Formularen werden beim Absenden verworfen.'],
   terms:['AGB','Alle Artikel und Preise dienen der Demonstration. Ein Testabschluss löst keinen Kaufvertrag aus.'],
   returns:['Widerruf','Im Demo-Shop werden keine kostenpflichtigen Bestellungen ausgelöst.'],
@@ -74,7 +74,15 @@ function render() {
   else if(route==='cart')main.innerHTML=basket();
   else if(route==='checkout')main.innerHTML=cart.length?page('Test-Checkout','<p>'+t('Order total','Bestellsumme')+' <strong>'+money(total())+'</strong></p><p>'+t('Simulation only. No payment or delivery.','Simulation ohne Zahlung oder Lieferung.')+'</p><button class="solid" id="order">'+t('Complete test order','Testbestellung abschließen')+'</button>'):basket();
   else if(route==='complete')main.innerHTML=page(t('Test order complete','Testbestellung abgeschlossen'),'<p>'+t('Your simulated order is complete.','Deine Bestellung wurde simuliert.')+'</p>'+link('collection',t('Continue shopping','Weiter einkaufen')));
-  else if(route==='about')main.innerHTML=page(t('About us','Über uns'),'<h2>Eine Idee. Ein Traum. Eine eigene Marke.</h2><p>SØLV•JO entstand aus dem Wunsch, eigene Ideen und Vorstellungen von Mode Wirklichkeit werden zu lassen. Von den ersten Entwürfen über die Auswahl der Stoffe und Farben bis zu den fertigen Kleidungsstücken steckt viel Liebe zum Detail in der Kollektion.</p><h2>My ideas. My signature.</h2><p>SØLV bedeutet Silber und steht für zeitlose Eleganz, Schlichtheit und Individualität. JO steht für jonasmannchen.</p><p>be yourself. be sølv•jo.</p>');
+  else if(route==='about')main.innerHTML=page(t('About us','Über uns'), `
+    <h2>Eine Idee. Ein Traum. Eine eigene Marke.</h2>
+    <p>Jonas wollte die Kleidung entwerfen, die er selbst gern trägt. Angefangen hat es mit einer Frage: Wie müsste ein Hoodie sitzen, damit er morgens immer wieder nach genau diesem greift?</p>
+    <p>Aus dieser Idee ist SØLV·JO entstanden. Vom ersten Entwurf bis zum fertigen Stück gibt es viele kleine Entscheidungen. Wie weit darf ein Shirt fallen? Welcher Stoff fühlt sich auch nach einem langen Tag noch gut an? Und wo kommt der Schriftzug am besten zur Geltung?</p>
+    <h2>Unser Name erzählt unsere Geschichte.</h2>
+    <p>SØLV bedeutet Silber. Wir mögen daran, wie schlicht es aussieht und wie es das Licht einfängt. JO steht für Jonas. Die beiden Buchstaben sind seine Unterschrift unter den Entwürfen.</p>
+    <p><em>My ideas. My signature.</em></p>
+    <p>Wie du die Sachen trägst, ist deine Geschichte. Vielleicht kombinierst du das weite Shirt mit deiner ältesten Jeans oder leihst dir den rosa Hoodie und gibst ihn am liebsten gar nicht mehr zurück. Genau solche Lieblingsstücke möchten wir machen.</p>
+    <p>be yourself. be sølv•jo.</p>`);
   else if(route==='contact')main.innerHTML=page(t('Contact','Kontakt'),'<form class="fields" id="contact"><label>Name<input required></label><label>Email<input type="email" required></label><label>'+t('Message','Nachricht')+'<textarea rows="5" required></textarea></label><button class="solid">'+t('Test message','Nachricht testen')+'</button><output></output></form>');
   else if(route==='account')main.innerHTML=page(t('Account','Konto'),'<p>'+t('You are browsing as a demo guest.','Du bist als Demo-Gast unterwegs.')+'</p>'+link('cart',t('View cart','Warenkorb ansehen')));
   else if(Object.hasOwn(information,route))main.innerHTML=page(information[route][0],'<p>'+information[route][1]+'</p>');
